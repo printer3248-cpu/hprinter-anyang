@@ -2,3 +2,5 @@ User-agent: *
 Allow: /
 
 Sitemap: https://anyang.hprinter.co.kr/sitemap.xml
+
+#DaumWebMasterTool:bc63f9ef1727cab84d9ed2a4d2c32383e9bcc7f9ce8274695d86e144d55c2741:NL+/hHI9BCi+CkEzk7qTug==
